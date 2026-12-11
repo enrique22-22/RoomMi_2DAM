@@ -3,6 +3,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:mat="http://materialdesigninxaml.net/winfx/xaml/themes"
         xmlns:local="clr-namespace:RoomMi"
         mc:Ignorable="d"
         Background="#202124"
@@ -41,10 +42,13 @@
             <StackPanel Grid.Row="1">
 
                 <!-- Boton Dashboard -->
-                <Button Margin="10,10,10,10" Background="Transparent" Height="50" HorizontalContentAlignment="Left" BorderBrush="Transparent"  >
+                <Button Margin="10,10,10,10" Background="#C52233" Height="50"
+                        HorizontalContentAlignment="Left" BorderBrush="Transparent"
+                        mat:ButtonAssist.CornerRadius="8">
+                    
                     <StackPanel Orientation="Horizontal">
                         <Image Source="/Recursos/Iconos/iconoDashboard2.png" Height="25" Stretch="Uniform" />
-                        <TextBlock Margin="10,0,0,0" Text="Dashboard" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+                        <TextBlock Margin="10,0,0,0" Text="Dashboard" Foreground="White" FontWeight="Bold" VerticalAlignment="Center" FontSize="18" />
                     </StackPanel>
                 </Button>
 

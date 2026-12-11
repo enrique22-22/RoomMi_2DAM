@@ -5,5 +5,8 @@
     <Compile Update="Vista\Dialogos\GestionReservas.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Update="Vista\Dialogos\PermisosRoles.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
   </ItemGroup>
 </Project>

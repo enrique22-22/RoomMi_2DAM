@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\enrsoralf\\RoomMi_2DAM\\RoomMi\\RoomMi\\RoomMi.csproj": {}
+    "C:\\Users\\enrsoralf.EDU\\RoomMi_2DAM\\RoomMi\\RoomMi\\RoomMi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\enrsoralf\\RoomMi_2DAM\\RoomMi\\RoomMi\\RoomMi.csproj": {
+    "C:\\Users\\enrsoralf.EDU\\RoomMi_2DAM\\RoomMi\\RoomMi\\RoomMi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\enrsoralf\\RoomMi_2DAM\\RoomMi\\RoomMi\\RoomMi.csproj",
+        "projectUniqueName": "C:\\Users\\enrsoralf.EDU\\RoomMi_2DAM\\RoomMi\\RoomMi\\RoomMi.csproj",
         "projectName": "RoomMi",
-        "projectPath": "C:\\Users\\enrsoralf\\RoomMi_2DAM\\RoomMi\\RoomMi\\RoomMi.csproj",
-        "packagesPath": "C:\\Users\\enrsoralf\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\enrsoralf\\RoomMi_2DAM\\RoomMi\\RoomMi\\obj\\",
+        "projectPath": "C:\\Users\\enrsoralf.EDU\\RoomMi_2DAM\\RoomMi\\RoomMi\\RoomMi.csproj",
+        "packagesPath": "C:\\Users\\enrsoralf.EDU\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\enrsoralf.EDU\\RoomMi_2DAM\\RoomMi\\RoomMi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\enrsoralf\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\enrsoralf.EDU\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
